@@ -40,4 +40,4 @@ This project uses machine learning algorithms to classify breast cancer tumors a
 Machine learning models can effectively assist in early detection of breast cancer, providing high accuracy and reliability.
 
 ## Author
-N Jyotsana
+Kajal
